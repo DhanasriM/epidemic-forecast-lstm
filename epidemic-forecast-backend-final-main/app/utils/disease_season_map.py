@@ -1,0 +1,122 @@
+"""
+Disease → Dominant Season Mapping
+"""
+
+def get_dominant_season(disease_name: str) -> str:
+    disease_name = disease_name.lower().strip()
+
+    disease_season_map = {
+
+    # ================= WINTER DOMINANT =================
+    "flu": "winter",
+    "influenza": "winter",
+    "covid": "winter",
+    "covid-19": "winter",
+    "common cold": "winter",
+    "pneumonia": "winter",
+    "bronchitis": "winter",
+    "tuberculosis": "winter",
+    "asthma": "winter",
+    "measles": "winter",
+    "mumps": "winter",
+    "whooping cough": "winter",
+    "pertussis": "winter",
+    "respiratory syncytial virus": "winter",
+    "laryngitis": "winter",
+    "sinusitis": "winter",
+    "ear infection": "winter",
+    "norovirus": "winter",
+    "meningitis": "winter",
+    "viral fever": "winter",
+
+    # ================= RAINY DOMINANT =================
+    "dengue": "rainy",
+    "malaria": "rainy",
+    "chikungunya": "rainy",
+    "japanese encephalitis": "rainy",
+    "zika": "rainy",
+    "cholera": "rainy",
+    "typhoid": "rainy",
+    "leptospirosis": "rainy",
+    "hepatitis a": "rainy",
+    "hepatitis e": "rainy",
+    "rotavirus": "rainy",
+    "amoebiasis": "rainy",
+    "giardiasis": "rainy",
+    "yellow fever": "rainy",
+    "west nile virus": "rainy",
+    "plague": "rainy",
+    "hand foot mouth disease": "rainy",
+    "viral diarrhea": "rainy",
+    "enterovirus": "rainy",
+    "acute gastroenteritis": "rainy",
+
+    # ================= SUMMER DOMINANT =================
+    "heatstroke": "summer",
+    "dehydration": "summer",
+    "food poisoning": "summer",
+    "salmonella": "summer",
+    "sunburn infection": "summer",
+    "conjunctivitis": "summer",
+    "skin infection": "summer",
+    "fungal infection": "summer",
+    "ringworm": "summer",
+    "heat rash": "summer",
+    "scabies": "summer",
+    "viral conjunctivitis": "summer",
+    "eczema flare": "summer",
+    "allergic dermatitis": "summer",
+    "herpes simplex": "summer",
+    "tick fever": "summer",
+    "campylobacter": "summer",
+    "listeriosis": "summer",
+    "traveler's diarrhea": "summer",
+    "waterborne infection": "summer",
+
+    # ================= SPRING DOMINANT =================
+    "allergy": "spring",
+    "hay fever": "spring",
+    "allergic rhinitis": "spring",
+    "pollen allergy": "spring",
+    "chickenpox": "spring",
+    "rubella": "spring",
+    "roseola": "spring",
+    "parvovirus": "spring",
+    "scarlet fever": "spring",
+    "lyme disease": "spring",
+    "adenovirus": "spring",
+    "seasonal asthma": "spring",
+    "eczema": "spring",
+    "h1n1": "spring",
+    "h3n2": "spring",
+    "viral pharyngitis": "spring",
+    "mononucleosis": "spring",
+    "hand rash virus": "spring",
+    "viral tonsillitis": "spring",
+    "respiratory allergy": "spring",
+
+    # ================= YEAR ROUND / VARIABLE =================
+    "hiv": "all",
+    "aids": "all",
+    "rabies": "all",
+    "hepatitis b": "all",
+    "hepatitis c": "all",
+    "ebola": "all",
+    "marburg": "all",
+    "smallpox": "all",
+    "polio": "all",
+    "anthrax": "all",
+    "bird flu": "all",
+    "swine flu": "all",
+    "nipah": "all",
+    "monkeypox": "all",
+    "hpv": "all",
+    "cervical cancer virus": "all",
+    "chronic bronchitis": "all",
+    "autoimmune flare": "all",
+    "chronic sinusitis": "all",
+    "unknown viral infection": "all"
+}
+
+
+    return disease_season_map.get(disease_name, "unknown")
